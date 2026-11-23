@@ -35,7 +35,7 @@ LLMs may include these statements for even the most mundane of subjects like ety
 
 When talking about biology (e.g., when asked to discuss an animal or plant species), LLMs tend to over-emphasize connections to the broader ecosystem or environment, even when those connections are tenuous or generic. LLMs also tend to belabor the species' conservation status and research and preservation efforts, even if the status is unknown and no serious efforts exist.
 
-As of mid-2026, LLMs frequently include these alongside hedging disclaimers, editorializing about how a particular distinction or nuance is important.
+As of mid-2026, LLMs frequently include these alongside hedging disclaimers or mentions of identification in primary/tertiary sources, editorializing about how a particular fact or inclusion in a source signifies importance.
 
 
 ==== Claims that a topic has influenced discussions about related topics ====
@@ -47,14 +47,13 @@ Examples
 
 === Undue emphasis on notability, attribution, and media coverage ===
 
-Similarly, LLMs act as if the best way to prove that a subject is notable is to hit readers over the head with claims of notability, often by detailing sources that a subject has been covered in and specifying what kind of sources they are (e.g., trade publications, regional media, etc). They often inaccurately attribute their own superficial analyses to the source. This is more common in text from AI tools released in 2025 or later.
+When LLMs generate Wikipedia text, they often attempt to prove that a subject is notable by hitting readers over the head with claims of notability, often by detailing sources that a subject has been covered in and specifying what kind of sources they are (e.g., trade publications, regional media, etc). They often inaccurately attribute their own superficial analyses to the source. This is most common in text from AI tools released from mid-2025 to mid-2026.
 This sign is narrow and distinct from human-written press releases, which have of course also cited news clippings for decades. The distinctions are the idiosyncratic phrasing above and the fact that the focus is placed on characteristics of the sources themselves: their contents, their availability/unavailability in public searching, and their classification in relation to the media landscape and the article's subject. When LLMs are asked to write a Wikipedia article, the result often echoes the exact wording of Wikipedia's guidelines like "independent coverage," as if the LLM has collapsed the context between the edit and its justification.
 
 
 ==== Undue emphasis on identification by primary or tertiary sources ====
 
-When an article subject is mentioned in primary or tertiary sources (e.g., official websites, databases, historical records), AI-generated text will still over-stress the existence and contents of those sources. The emphasis will generally be on how these sources identify the article subject and/or a fact about them, usually in a stilted and formulaic manner.
-This sign became common starting in 2026.
+When an article subject is mentioned in primary or tertiary sources (e.g., official websites, databases, historical records), AI-generated text from 2026 on will still over-stress the existence and contents of those sources. The emphasis will generally be on how these sources identify the article subject and/or a fact about them, usually in a stilted and formulaic manner.
 
 
 ==== Undue emphasis on online presence ====
@@ -335,7 +334,7 @@ Many LLM-generated comments tend to sound like they're coming from a clerk or cu
 == Edit summaries ==
 
 AI edit summaries tend to follow "templates" with distinct idiosyncracies that are uncommon to nonexistent in edit summaries prior to 2023. The presence of such summaries strongly suggests that the edits themselves are also AI-generated, as it is unlikely someone would use AI for a simple summary but not the much more time-consuming task of writing.
-Note that these are rigid formulae. The more a summary deviates from the pattern, the less likely it is to be AI-generated. Edit summaries with common abbreviations, such as "ce" for "copy edit," are also unlikely to be wholly AI-generated.
+Note that these are rigid formulae. The more a summary deviates from the pattern, the less likely it is to be AI-generated. Edit summaries with common abbreviations, such as "ce" for "copy edit", are also unlikely to be wholly AI-generated.
 As with all LLM-generated text, typical AI edit summaries have changed over time. Older AI edit summaries are often written in first-person with typical signs of older LLM output, such as AI vocabulary, emoji, (attempted) list formatting, or markdown formatting. Newer AI summaries are more likely to be exhaustively procedural about the editing process and how it complies with Wikipedia guidelines and policies. Here are some representative examples from various years.
 
 
@@ -345,7 +344,7 @@ As with all LLM-generated text, typical AI edit summaries have changed over time
 === Canned assurance of adherence to Wikipedia policies and guidelines ===
 
 AI-generated edit summaries will often reassure the reader to a nearly self-conscious extent that the edit was made in compliance with various Wikipedia PAGs like neutrality and sourcing requirements. They will often directly state that these are Wikipedia's guidelines.
-Human editors do occasionally express that they are editing text because it violates a particular manual of style entry or guideline, but this is normally done in a brief and specific manner with a link to the particular item. For example, "removed excessive links per MOS:OVERLINK", whereas the AI-generated equivalent is usually more verbose and yet less specific (because the human editor behind the bot does not know the relevant guidelines to be able to prompt anything more specific than "make this more neutral"), explaining that they reorganised a section to "ensure neutrality," "improve attribution," "comply with the manual of style" or the like. Human editors are also unlikely to spell out the obvious fact that edits they make on Wikipedia are for Wikipedia.
+Human editors do occasionally express that they are editing text because it violates a particular manual of style entry or guideline, but this is normally done in a brief and specific manner with a link to the particular item. For example, "removed excessive links per MOS:OVERLINK", whereas the AI-generated equivalent is usually more verbose and yet less specific (because the human editor behind the bot does not know the relevant guidelines to be able to prompt anything more specific than "make this more neutral"), explaining that they reorganised a section to "ensure neutrality", "improve attribution", "comply with the manual of style" or the like. Human editors are also unlikely to spell out the obvious fact that edits they make on Wikipedia are for Wikipedia.
 The more of these assurances there are stacked in a single edit summary, especially if they cover a wide variety of "improvements" that a human editor is less likely to cover in a single edit, the stronger the sign.
 
 
@@ -362,7 +361,7 @@ A human editor is far more likely to focus on the actual content of the prose th
 
 
 === Overemphasis on parameter/template names and markup idiosyncracies ===
-AI edit summaries often itemize the specific names of infobox or reference parameters, and templates affected by their edits, often with their original markup, such as brackets, equals signs, and so on. They often specify that they have added "inline citations," "internal links," or other such terminology. Human editors are unlikely to provide this level of granular detail -- especially if the editor is new and unfamiliar with the minutiae of Wikipedia's markup.
+AI edit summaries often itemize the specific names of infobox or reference parameters, and templates affected by their edits, often with their original markup, such as brackets, equals signs, and so on. They often specify that they have added "inline citations", "internal links", or other such terminology. Human editors are unlikely to provide this level of granular detail –  especially if the editor is new and unfamiliar with the minutiae of Wikipedia's markup.
 
 
 === Reference to AfC review ===
@@ -422,7 +421,7 @@ Note: This sign should only be used in one direction. Someone rapidly adding a l
 
 
 === Differences between LLMs ===
-Each model and version of AI chatbots have a distinctive way of writing (idiolect),, and what is typical for GPT-5 is not necessarily characteristic of GPT-4 or Gemini.
+Each model and version of AI chatbots have a distinctive way of writing (idiolect), and what is typical for GPT-5 is not necessarily characteristic of GPT-4 or Gemini.
 For example, text from ChatGPT (circa GPT-4o-2024-08-06) and Grok (Grok-Beta, as of late 2024/early 2025) exhibit characteristics that Gemini (1-5 Pro) and Claude (3.5-Sonnet) do not:
 
 focusing on broader context is more characteristic of ChatGPT and Grok than Gemini and Claude.
@@ -440,7 +439,7 @@ Bias occurs in LLMs based upon what the LLM was trained to do or the training da
 
 === Age of text relative to ChatGPT launch ===
 ChatGPT was launched to the public on November 30, 2022. Although OpenAI had similarly powerful LLMs before then, they were paid services and not easily accessible or known to lay people. Thus, if an edit was made before November 30, 2022, AI use can be safely ruled out for the corresponding text. While some older writing displays some of the AI signs given in this list, the vastness of Wikipedia allows for these coincidences.
-The age of any given block of text can be found using Who Wrote That? (WWT) or WikiBlame (WB), tools that find the revision at which the text was inserted. If the text is older than the first revision examined by the tool, WWT will simply display no information for the selected text while WB will indicate that it was present in the earliest selected revision.
+The age of any given block of text can be found using Who Wrote That? (WWT) or WikiBlame (WB), tools that find the revision at which the text was inserted. If the text is older than the first revision examined by the tool, WWT will simply display no information for the selected text, while WB will indicate that it was present in the earliest selected revision.
 
 
 === Ability to explain one's own editorial choices ===
@@ -448,7 +447,8 @@ Editors should be able to explain why they made an edit or mistake. For example,
 
 
 === Syntax ===
-LLMs writing or editing Wikipedia articles will attempt, by default, to produce text in what it considers to be "formal, neutral, encyclopedic tone." This manifests as AI-generated text avoiding certain syntactic constructions that are both common in human writing and often perfectly acceptable per the Manual of Style--and in some cases, even preferred by it.
+
+LLMs writing or editing Wikipedia articles will attempt, by default, to produce text in what it considers to be "formal, neutral, encyclopedic tone". This manifests as AI-generated text avoiding certain syntactic constructions that are both common in human writing and often perfectly acceptable per the Manual of Style –  and in some cases, even preferred by it.
 Specifically, the following have been empirically observed, over 25 years of Wikipedia writing, to be more common in Wikipedia articles written by humans than in AI-generated text:
 
 Simple is/has phrases, such as there is a, it has a.
@@ -540,6 +540,7 @@ It must be noticed, however, that editors who are not native English speakers mi
 Wikipedia:Artificial intelligence resources
 Wikipedia:Artificial intelligence
 User:Guy Macon/AI Slop Detection
+User:Athanelar/Chatbot transcript analyses
 
 
 == Notes ==
