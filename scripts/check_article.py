@@ -14,7 +14,7 @@ from pathlib import Path
 
 TITLE = "Wikipedia:Signs of AI writing"
 API = "https://en.wikipedia.org/w/api.php"
-USER_AGENT = "natural-writing-skill-updater/1.0 (https://github.com/)"
+USER_AGENT = "natural-writing-skill-updater/1.1 (https://github.com/virsis-bot/natural-writing-skill)"
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "source"
