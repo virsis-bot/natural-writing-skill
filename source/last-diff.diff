@@ -1,9 +1,27 @@
---- rev 1387041075
-+++ rev 1388199657
-@@ -462,5 +462,5 @@
- False accusations of AI use can drive away new editors and foster an atmosphere of suspicion. Before claiming AI was used, consider whether the Dunning–Kruger effect or confirmation bias may be clouding your judgement. Detecting LLM texts on the basis of style alone is not as easy as it seems, see § Your detection ability in this page. Here are several somewhat commonly used indicators that are ineffective in LLM detection—and may even indicate the opposite.
+--- rev 1388199657
++++ rev 1389877657
+@@ -50,4 +50,5 @@
+ When LLMs generate Wikipedia text, they often attempt to prove that a subject is notable by hitting readers over the head with claims of notability, often by detailing sources that a subject has been covered in and specifying what kind of sources they are (e.g., trade publications, regional media, etc). They often inaccurately attribute their own superficial analyses to the source. This is most common in text from AI tools released from mid-2025 to mid-2026.
+ This sign is narrow and distinct from human-written press releases, which have of course also cited news clippings for decades. The distinctions are the idiosyncratic phrasing above and the fact that the focus is placed on characteristics of the sources themselves: their contents, their availability/unavailability in public searching, and their classification in relation to the media landscape and the article's subject. When LLMs are asked to write a Wikipedia article, the result often echoes the exact wording of Wikipedia's guidelines like "independent coverage," as if the LLM has collapsed the context between the edit and its justification.
++Examples
  
--Perfect grammar – While modern LLMs are known for high grammatical proficiency, many editors are also skilled writers or come from professional writing backgrounds. (See also § Sudden shift in English variety use.)
-+Perfect grammar – While modern LLMs are known for high grammatical proficiency, many editors are also skilled writers or come from professional writing backgrounds. (See also § Pronounced shift in writing style.)
- Combination of casual and formal registers, or language that sounds both "clinical" and "emotional" – This may indicate the casual writing of a person in a technical field, such as computer science. It may also indicate youth, a preference for mixed registers, playfulness, or neurodivergence. In the case of a wiki, it may simply be the result of multiple editors adding to a page.
- "Bland" or "robotic" prose – LLM output has specific traits, as detailed above, and it skews positive and verbose by default. While these tendencies are formulaic, they may not scan as "robotic" to those unfamiliar with AI writing.
+ 
+@@ -345,5 +346,5 @@
+ 
+ AI-generated edit summaries will often reassure the reader to a nearly self-conscious extent that the edit was made in compliance with various Wikipedia PAGs like neutrality and sourcing requirements. They will often directly state that these are Wikipedia's guidelines.
+-Human editors do occasionally express that they are editing text because it violates a particular manual of style entry or guideline, but this is normally done in a brief and specific manner with a link to the particular item. For example, "removed excessive links per MOS:OVERLINK", whereas the AI-generated equivalent is usually more verbose and yet less specific (because the human editor behind the bot does not know the relevant guidelines to be able to prompt anything more specific than "make this more neutral"), explaining that they reorganised a section to "ensure neutrality", "improve attribution", "comply with the manual of style" or the like. Human editors are also unlikely to spell out the obvious fact that edits they make on Wikipedia are for Wikipedia.
++Human editors do also cite Wikipedia policies and guidelines in edit summaries. When they do, the summaries are generally either comments clearly intended for other editors (e.g., "Please cite a reliable source for this, see WP:CITE, WP:RS."); or brief statements, often linking to the abbreviation (e.g., "Copy edit per MOS:DUPLINK, MOS:OVERLINKING."). Human editors are also unlikely to spell out the obvious fact that edits they make on Wikipedia are for Wikipedia.
+ The more of these assurances there are stacked in a single edit summary, especially if they cover a wide variety of "improvements" that a human editor is less likely to cover in a single edit, the stronger the sign.
+ 
+@@ -362,9 +363,9 @@
+ 
+ === Overemphasis on parameter/template names and markup idiosyncracies ===
+-AI edit summaries often itemize the specific names of infobox or reference parameters, and templates affected by their edits, often with their original markup, such as brackets, equals signs, and so on. They often specify that they have added "inline citations", "internal links", or other such terminology. Human editors are unlikely to provide this level of granular detail –  especially if the editor is new and unfamiliar with the minutiae of Wikipedia's markup.
++AI edit summaries often itemize the specific names of infobox or reference parameters, and templates affected by their edits, often with their original markup, such as brackets, equals signs, and so on. They often specify that they have added "inline citations", "internal links", or other such terminology. Human editors are unlikely to provide this level of granular detail – especially if the editor is new and unfamiliar with the minutiae of Wikipedia's markup – unless they are using tools like AutoWikiBrowser, where the summaries will be recognizable boilerplate.
+ 
+ 
+ === Reference to AfC review ===
+-AI edit summaries following a decline at AfC will often specifically mention that the edits were made to address the feedback given by the reviewer, a statement so obvious that a human would not typically feel the need to state it.
++AI edit summaries following a decline at AfC will often specifically mention that the edits were made to address the feedback given by the reviewer, a statement so obvious that a human would not typically feel the need to make it.
+ 
+ 
