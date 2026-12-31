@@ -1,7 +1,7 @@
 This is a list of writing and formatting conventions typical of AI chatbots such as ChatGPT, with real examples taken from Wikipedia articles, drafts, comments, and other content. It is a field guide to help detect undisclosed AI-generated content on Wikipedia: while some of the signs may be broadly applicable, some may not apply in a non-Wikipedia context. Not all text featuring these indicators is AI-generated, as the large language models that power AI chatbots are trained on human writing, including Wikipedia. Many elements of AI writing can be found in editorials, blogs, or fan fiction.
 Moreover, this list is descriptive, not prescriptive; it consists of observations, not rules. Advice about formatting or language to avoid can be found in the policies and guidelines and the Manual of Style, but does not belong on this page. The patterns listed here are also only potential signs of a problem, not the problem itself. While many of these issues are immediately obvious and easy to fix—e.g., excessive boldface, broken markup, citation style quirks—they can point to less outwardly visible problems that carry much more serious policy risks. Please do not merely treat these signs as the problems to be fixed; that could just make detection harder. The actual problems are those deeper concerns, so make sure to address them, either yourself or by flagging them, per the relevant guide.
 The speedy deletion policy criterion G15 (Unambiguously LLM-generated pages) lists some signs of AI writing, but is limited to the most objective ones. The remaining signs covered here are not sufficient on their own for speedy deletion.
-As of October 2026, the most common signs of newly AI-generated text on Wikipedia (besides the unambiguous indicators above) are Markdown, AI edit summaries, hedging disclaimers about source availability and usage, vague expression of connection or association, and undue emphasis on identification by primary sources.
+As of December 2026, the most common signs of newly AI-generated text on Wikipedia (besides the unambiguous indicators above) are Markdown, AI edit summaries, hedging disclaimers about source availability and usage, vague expression of connection or association, undue emphasis on identification in primary/tertiary sources, and chatbot communication in HTML comments.
 
 
 == Caveats ==
@@ -14,9 +14,9 @@ Do not solely rely on artificial intelligence content detection tools (such as G
 
 === Your detection ability ===
 
-Do not rely too much on your own judgment. Humans are notoriously bad at distinguishing human and LLM-generated text. While research on humans' abilities to detect AI-generated text is still limited, a 2025 study has shown that human ability to distinguish LLM text from human is no better than random chance. Another 2025 study on German theses has shown that humans managed a "recognition rate of 57 % for AI texts and 64 % for human-generated texts".
-In a 2025 preprint, a subset of 'expert' annotators correctly identified 90% of AI-generated text (and misidentified 3.3% of human-written text) as AI-generated. Study participants who didn't use LLMs much did only slightly better than random chance (in both directions).
-Note, also, that human speech and writing is being influenced by LLMs, and thus they are becoming more similar. This was already evident in 2024, as shown by a study that detected a significant LLM influence in spoken content (e.g. conversational podcasts). Further studies seem to confirm this influence on language, including semantics and word choices. However, this is a lagging and patchwork process, and the reverse is not true: LLM output is not becoming more similar to that of human writing.
+Do not rely too much on your own judgment. While research on humans' abilities to detect AI-generated text is still limited, a 2025 study found that human ability to distinguish LLM text from human is no better than random chance. Another 2025 study on German theses has shown that humans managed a "recognition rate of 57 % for AI texts and 64 % for human-generated texts".
+In a 2025 preprint, a subset of 'expert' annotators correctly identified 90% of AI-generated text (and misidentified 3.3% of human-written text) as AI-generated, with the majority vote of several such annotators being more accurate and misidentifying no human-written text. Study participants who didn't use LLMs much did only slightly better than random chance (in both directions).
+Human speech and writing is also being influenced by LLMs. A 2024 study already detected LLM influence in spoken content (e.g. conversational podcasts). Some further studies also find evidence for convergence toward LLM output in human language use, including in semantics and word choices. However, this is a lagging and patchwork process, and the converse is not true: LLM output is not converging toward human writing.
 
 
 == Content ==
@@ -34,6 +34,8 @@ Examples
 LLMs may include these statements for even the most mundane of subjects like etymology or population data. Sometimes, they add hedging preambles acknowledging that the subject is of relatively low importance, before talking about its importance anyway.
 
 When talking about biology (e.g., when asked to discuss an animal or plant species), LLMs tend to over-emphasize connections to the broader ecosystem or environment, even when those connections are tenuous or generic. LLMs also tend to belabor the species' conservation status and research and preservation efforts, even if the status is unknown and no serious efforts exist.
+
+
 
 As of mid-2026, LLMs frequently include these alongside hedging disclaimers or mentions of identification in primary/tertiary sources, editorializing about how a particular fact or inclusion in a source signifies importance.
 
@@ -54,7 +56,7 @@ Examples
 
 ==== Undue emphasis on identification by primary or tertiary sources ====
 
-When an article subject is mentioned in primary or tertiary sources (e.g., official websites, databases, historical records), AI-generated text from 2026 on will still over-stress the existence and contents of those sources. The emphasis will generally be on how these sources identify the article subject and/or a fact about them, usually in a stilted and formulaic manner.
+When an article subject is mentioned in primary or tertiary sources (e.g., official websites, databases, historical records), AI-generated text from 2026 on will still over-stress the existence and contents of those sources. The emphasis will generally be on how these sources identify the article subject and/or a fact about them, usually in a stilted and formulaic manner. As with the previous sign, this indicator is stronger when the fact identified is trivial or uncontested.
 
 
 ==== Undue emphasis on online presence ====
@@ -106,7 +108,6 @@ The words that LLMs overuse have changed over time. For instance, the word delve
 2023 to mid-2024 (GPT-4): Additionally, boasts, bolstered, crucial, delve, emphasizing, enduring, garner, intricate/intricacies, interplay, key, landscape, meticulously, pivotal, underscore, tapestry, testament, valuable, vibrant
 Mid-2024 to mid-2025 (GPT-4o): align with, bolstered, crucial, emphasizing, enhance, enduring, fostering, highlighting, pivotal, showcasing, underscore, vibrant
 Mid-2025 to mid-2026 (GPT-5): emphasizing, enhance, highlighting, showcasing (plus words associated with "Canned emphasis on notability, attribution, and media coverage")
-Mid-2026 and on (GPT-6): challenge, clearer, dependable, echoed, foster, leverage, matters, multifaceted, practical, prioritize, quietly, steady, universally (with much more period and comma usage and shorter sentences around a strict 8–20 word limit)
 The distribution of "AI vocabulary" is also somewhat different depending on the chatbot or LLM used. Grok output is particularly idiosyncratic: it overuses superficially "scientific" words like causal, empirical, correlate, and continues to overuse underscore as of 2026.
 This section is to be taken as literally as possible: a word being overused by AI does not imply that its synonyms are also overused. Also, keep context in mind. For example, while the figurative use of "underscore" is ubiquitous in earlier AI text, the word can also refer to a literal underline mark or to incidental music.
 
@@ -181,13 +182,26 @@ Using curly quotation marks (“”) and apostrophes (’) instead of straight o
 
 === Collaborative communication ===
 
-Editors sometimes paste text from an AI chatbot that was meant as correspondence, prewriting or advice, rather than article content. This may appear in article text or within comments (<!-- -->).
+Editors sometimes paste text from an AI chatbot that was meant as correspondence, prewriting or advice, rather than article content. This may appear in article text or within HTML comments (<!-- -->), which are only visible when editing the wikisource.
 Examples
 
 
 === Hedging disclaimers about source availability and recommended usage ===
 
-Chatbots will often attempt to fill perceived gaps in article content by drawing attention to the fact that there are gaps, or otherwise include cautionary disclaimers.
+Chatbots will often attempt to fill perceived gaps in article content by drawing attention to the fact that there are gaps, or otherwise include cautionary disclaimers. The exact way they do this varies by model and year.
+
+
+==== Mid-2026–present ====
+Modern chatbots frequently include disclaimers in their generated writing about how sources should be used or other "corrective framings." There are at least three known patterns:
+
+Negative parallelism constructions, usually with "rather than", warning that a source or claim should be treated as [something speculative/subjective/symbolic/partial] rather than [something definitive/verified/complete].
+Cautioning that the available information does not establish [some firm conclusion].
+Disambiguating a topic by stating it "should not be confused" with another topic. (Note: This pattern is less reliable than the above two.)
+This pattern is extremely uncommon, verging on unheard-of, in AI output prior to mid-2026 (roughly coinciding with the July release of GPT-5.6). If an edit containing these disclaimers predates July 2026, it is far less likely to be AI-generated.
+
+
+==== 2024–2025 ====
+From roughly 2024 to 2025, LLM-generated text often included highly formulaic disclaimers that certain pieces of expected information were not publicly available or not found in web searches and/or user-provided text. These disclaimers often included text about what that missing information "likely" could be, and sometimes why it is significant. This information is entirely speculative (including the very claim that it's "not documented") and may be based on loosely related topics or completely fabricated. When the unknown information is about an individual's personal life, these disclaimers often stated that the person "maintains a low profile", "keeps personal details private", or something similar.
 
 
 ==== 2023–2024 ====
@@ -195,25 +209,10 @@ Chatbots will often attempt to fill perceived gaps in article content by drawing
 Older LLMs (~2023) often added didactic disclaimers about topics being "important to note". This frequently took the form of advice to an imagined reader regarding safety or controversial topics, or disambiguating topics that varied in different locales/jurisdictions. Several such disclaimers appear in OpenAI's GPT-4 system card as examples of "partial refusals".
 
 
-==== 2024–2025 ====
-Chatbots with retrieval-augmented generation (e.g., the ability to search the web) often fail to find sources on a given topic, or to find information within the sources a user provides. When this happens, they often output a statement claiming that the information is not publicly available. They may also pair it with text about what that information "likely" may be and why it is significant. This information is entirely speculative (including the very claim that it's "not documented") and may be based on loosely related topics or completely fabricated. When that unknown information is about an individual's personal life, this disclaimer often states that the person "maintains a low profile", "keeps personal details private", etc. This is also speculative.
-
-
-==== Mid-2026–present ====
-As of mid-2026, chatbots frequently include disclaimers about how sources should be used or other "corrective framings." There are at least three known patterns:
-
-Negative parallelism constructions, usually with "rather than", warning that a source or claim should be treated as [something speculative/subjective/symbolic] rather than [something definitive/verified].
-Cautioning that the available information does not establish [some firm conclusion].
-Disambiguating a topic by stating it "should not be confused" with another topic. (Note: This pattern is less reliable than the above two.)
-This pattern is extremely uncommon, verging on unheard-of, in AI output prior to mid-2026 (roughly coinciding with the July release of GPT-5.6). If an edit containing these disclaimers predates July 2026, it is far less likely to be AI-generated.
-
-
 === Phrasal templates and placeholder text ===
 
 AI chatbots may generate responses with fill-in-the-blank phrasal templates (as seen in the game Mad Libs) for the LLM user to replace with words and phrases pertaining to their use case. However, some LLM users forget to fill in those blanks. Note that non-LLM-generated templates exist for drafts and new articles, such as Wikipedia:Artist biography article template/Preload and pages in Category:Article creation templates.
 Examples
-
-LLM-generated infobox edits may contain comments stating that text or images should be added if/when sources are available, and sometimes contain instructions to upload images to Wikimedia Commons. These are not the same as the predefined boilerplate comments included in many templates, such as Infobox company, despite occasional resemblances -- for example, articles with Infobox military person often contain the boilerplate "Add spouse if reliably sourced." Before citing this sign, check whether the comment in question is part of the infobox template.
 
 
 ==== Date placeholders ====
@@ -228,12 +227,21 @@ insource:/20[0-9][0-9]-(XX|xx)-(XX|xx)/
 
 ==== URL placeholders ====
 
-Historically, LLMs have used strings such as INSERT_SOURCE_URL_## or INSERT_WEBSITE_URL_HERE to fill the URL field in citations.
+Historically, LLMs have used strings such as INSERT_SOURCE_URL_## or INSERT_WEBSITE_URL_HERE to fill the URL field in citations. This still happens, but not as frequently anymore.
 
 Although the URL example.com is used as a placeholder by many of the templates that some drafters use, links to subpages of that URL (e.g. http://www.example.com/source1) could be an indicator of LLM use.
 
 Links to searches
 example.com/
+
+
+=== Editing instructions/annotations in HTML comments ===
+
+Chatbots will commonly leave instructions in HTML comments requesting that an editor make certain changes to the text -- for example, to fact-check a statement, add sources, replace placeholders, or follow certain procedures before publishing an article or submitting the draft. The chatbot may also annotate the text it added (often regarding notability or reliable/independent sourcing). These comments may appear inline, short statements preceding headers, large blocks preceding article text, or all of these; they are often highly verbose, sometimes containing subsections, dividers, and the like.
+Of course, the fact that these comments made it into a published article casts doubt upon whether the editor followed the instructions, or saw them at all.
+
+|}
+LLM-generated infobox edits may contain comments stating that text or images should be added if/when sources are available, and sometimes contain instructions to upload images to Wikimedia Commons. These are not the same as the predefined boilerplate comments included in many templates, such as Infobox company, despite occasional resemblances -- for example, articles with Infobox military person often contain the boilerplate "Add spouse if reliably sourced." Before citing this sign, check whether the comment in question is part of the infobox template.
 
 
 == Markup irregularities ==
@@ -251,6 +259,10 @@ Other bugs: Placing articles in nonexistent categories and attempting to transcl
 === Broken external links ===
 If a new article or draft has multiple citations with external links, and several of them are broken (e.g., non-existent websites or 404 errors), this is a strong sign of an AI-generated page, particularly if the dead links are not found in website archiving sites like the Internet Archive. Most links become broken over time, but these factors make it unlikely that the link was ever real.
 Watch out for:  Links that don't work for you, but do work for other people (e.g., journal articles accessed through a university library); links that were mangled by bots and scripts (e.g., to add incorrect identifiers or to remove seemingly unnecessary parts of the URL); links that are missing the start or end (a sign of a human copy/pasting the URL).
+
+
+=== Complete citations with incomplete links ===
+LLMs have a tendency to write complete citations but not link to the webpage the citations refer to; rather, it links to the home page of the website, e.g. example.com instead of example.com/article like the citation would suggest.
 
 
 === Invalid DOI and ISBNs ===
@@ -322,7 +334,7 @@ Pages without inline citations
 
 In many cases, some users have copy-pasted text from AI chatbots into their comments. Comments and nominations suspected of having been pasted from an LLM may be collapsed via {{collapse AI}} or closed entirely in accordance with Wikipedia:Talk page guidelines § LLM-generated. Asides from making any of the mistakes listed on this page, editors who use large language models or similar technology to write their comments are also likely to:
 
-Misquote policies and guidelines and cite made-up shortcuts that don't lead to any existing project page. In rare cases, they might simply cite "WP".
+Misquote policies and guidelines and cite made-up (or, in rare cases empty) shortcuts that don't lead to any existing project page.
 Transclude maintenance banners whenever they mention them.
 Post lengthy comments divided into sections with titles, either written in Markdown, plain text, or as level-2 or level-3 subheadings.
 Downplay their LLM use by claiming to have put some human effort into their work or that their comments reflect their thoughts.
@@ -330,6 +342,9 @@ Request input from their critics or other editors to help them determine exactly
 Dismiss concerns about the origin of their content as being based on unsubstantiated speculation rather than "concrete" facts or evidence.
 Urge critics to redirect their concerns towards improving content instead of worrying about whether it was produced by or modified via a large language model.
 Many LLM-generated comments tend to sound like they're coming from a clerk or customer service representative, with users claiming to have "carefully reviewed" their supposed work, apologizing for any inconvenience they "may have" caused, and saying things along the lines of "If there are specific issues that need to be resolved, please point them out to me, and I will try to resolve them." Given that AI-powered writing assistance tools are often marketed for use at work, this may not be surprising.
+Links to searches
+
+insource:"Collapse AI"
 
 
 == Edit summaries ==
@@ -344,25 +359,24 @@ As with all LLM-generated text, typical AI edit summaries have changed over time
 
 === Canned assurance of adherence to Wikipedia policies and guidelines ===
 
-AI-generated edit summaries will often reassure the reader to a nearly self-conscious extent that the edit was made in compliance with various Wikipedia PAGs like neutrality and sourcing requirements. They will often directly state that these are Wikipedia's guidelines.
-Human editors do also cite Wikipedia policies and guidelines in edit summaries. When they do, the summaries are generally either comments clearly intended for other editors (e.g., "Please cite a reliable source for this, see WP:CITE, WP:RS."); or brief statements, often linking to the abbreviation (e.g., "Copy edit per MOS:DUPLINK, MOS:OVERLINKING."). Human editors are also unlikely to spell out the obvious fact that edits they make on Wikipedia are for Wikipedia.
-The more of these assurances there are stacked in a single edit summary, especially if they cover a wide variety of "improvements" that a human editor is less likely to cover in a single edit, the stronger the sign.
+AI-generated edit summaries will often reassure the reader to a nearly self-conscious extent that the edit was made in compliance with various Wikipedia PAGs like neutrality and sourcing requirements, often invoking shortcuts like WP:V. They will often directly state that these are Wikipedia's guidelines. The more of these assurances that are stacked in a single edit summary, the stronger the sign.
+While human editors are also notorious for over-citing guidelines, they usually don't do that in edit summaries. When they do, their summaries are generally either comments clearly directed at other editors (e.g., "Please cite a reliable source for this, see WP:CITE, WP:RS."), or vague and terse statements (e.g., "Made the tone a bit more neutral"), rather than the lengthy justifications typical of AI. Human editors are also unlikely to spell out the obvious fact that edits they make on Wikipedia are for Wikipedia.
 
 
 === Specific mentions of "preserved" or "retained" information, "avoided" mistakes, and other procedural statements ===
 
-It is unusual for a human edit summary to include mention of material that was not edited or things that they didn't do. It is, however, exactly what one might expect from an AI which has been prompted to edit the article to accomplish X and Y but to specifically preserve or avoid changing Z.
-As seen in the examples below, this typically goes hand in hand with the vague, canned assurances of adherence to/improvement in line with the PAGs/the MOS also discussed in this section; in the format of "Revised [section] to [improve/ensure/etc] [neutrality/verifiability/etc] while preserving [whatever]" or the inverse.
+It is unusual for a human edit summary to mention material that was not edited or things that they didn't do. It is, however, exactly what one might expect from an AI which has been prompted to edit the article to accomplish X and Y but to specifically preserve or avoid changing Z.
+As seen in the examples below, this typically goes hand in hand with the canned assurances of adherence to/improvement in line with the PAGs/the MOS also discussed in this section; in the format of "Revised [section] to [improve/ensure/etc] [neutrality/verifiability/etc] while preserving [whatever]" or the inverse.
 
 
 === Overemphasis on presence/reliability of citations ===
 
-One of the common general signs of AI generated text is the tendency to allude to the existence of coverage but not actually summarise the content of that coverage. A similar form of this manifests in edit summaries, where an excessive focus is placed on the fact that the content added is "sourced", "closely attributed" to "reliable sources", that "citations" or "coverage" were added, and so on. They will often note that they are independent or secondary sources, echoing the guidelines on notability or reliability.
-A human editor is far more likely to focus on the actual content of the prose they added (e.g., "Added info about the artist's debut") rather than only vaguely mentioning the source that information is linked to.
+A common sign of AI-generated Wikipedia text is the tendency to gratuitously mention the existence of coverage. A similar tendency manifests in AI-generated edit summaries, which will proclaim lengthily that articles were "expanded with sourced information," that edits "added independent reliable sources" (often listing those sources in parentheses), or that they included "verified details." Such summaries often go into exhaustive detail about the classification of those sources (e.g., secondary, peer-reviewed, third-party) and the minutiae of what was derived from them.
+Human editors, when they mention citations, are more likely to briefly note them and move on (e.g. "Added a source for Kismet", "Added citation, removed citation needed tag").
 
 
 === Overemphasis on parameter/template names and markup idiosyncracies ===
-AI edit summaries often itemize the specific names of infobox or reference parameters, and templates affected by their edits, often with their original markup, such as brackets, equals signs, and so on. They often specify that they have added "inline citations", "internal links", or other such terminology. Human editors are unlikely to provide this level of granular detail – especially if the editor is new and unfamiliar with the minutiae of Wikipedia's markup – unless they are using tools like AutoWikiBrowser, where the summaries will be recognizable boilerplate.
+AI edit summaries often itemize the specific names of infobox or reference parameters, and templates affected by their edits, often with their original markup, such as brackets, equals signs, and so on. Human editors are unlikely to provide this level of granular detail – especially if the editor is new and unfamiliar with the minutiae of Wikipedia's markup – unless they are using tools like AutoWikiBrowser, where the summaries will be recognizable boilerplate.
 
 
 === Reference to AfC review ===
@@ -470,6 +484,7 @@ Transition words (in isolation) – Older AI text tended to formulaically overus
 Unsourced content – More than 570,000 articles are tagged as needing citations, and most of them predate LLMs. Meanwhile, since modern LLM chatbots can search the web and view sources a user provides to it, citations are fairly common now in AI-generated text. This does not mean they are accurate citations, but they are there.
 Bizarre wikitext – While LLMs may hallucinate templates or generate wikitext code with invalid syntax for reasons explained in § Use of Markdown, they are not likely to generate content with certain random-seeming, "inexplicable" errors and artifacts (excluding the ones listed here in WP:AIMARKDOWN). Bizarrely placed HTML tags like <span> are more indicative of poorly programmed browser extensions or a known bug with Wikipedia's content translation tool (T113137). Misplaced syntax like ''Catch-22 i''s a satirical novel. (rendered as "Catch-22 is a satirical novel.") are more indicative of mistakes in VisualEditor, where such errors are harder to notice than in source editing.
 Correct wikitext –  Especially if the person is using the visual editor or has found the Preview button, getting the formatting correct, even for complex templates, is normal.
+Identical paragraphs in multiple articles: This is more likely to be boilerplate text that has been pasted, substituted or transcluded onto a page.
 
 
 == Historical indicators ==
@@ -478,7 +493,7 @@ The following indicators were common in text generated by older AI models, but a
 
 === Promotional and advertisement-like language (2023–2025) ===
 
-Older LLMs had serious problems keeping a neutral tone. Even when prompted to use an encyclopedic style, their output often tended toward press release-like writing, or like the prose of a travel guide. While this did not apply to all promotional writing -- in particular, AI-generated articles tended to avoid superlative or obviously positive statements like "the best" -- the stylistic trend was noticeable.
+Older LLMs had serious problems keeping a neutral tone. Even when prompted to use an encyclopedic style, their output often tended toward press release — like writing, or like the prose of a travel guide. While this did not apply to all promotional writing — in particular, AI-generated articles tended to avoid superlative or obviously positive statements like "the best" — the stylistic trend was noticeable.
 However, this blatant promotional tone became less common in AI output starting around 2024, and is no longer common in newer LLM output unless a user specifically asks for it. While LLM-generated Wikipedia articles are often "promotional" in terms of conflict of interest or the information it includes (e.g., focusing on awards), the prose itself is less likely to be.
 Examples
 
@@ -537,6 +552,7 @@ It must be noticed, however, that editors who are not native English speakers mi
 
 
 == See also ==
+
 {{Looks AI-generated}}, which appears as  Looks AI-generated to me.
 Wikipedia:Artificial intelligence resources
 Wikipedia:Artificial intelligence
@@ -556,3 +572,4 @@ User:Athanelar/Chatbot transcript analyses
 == External links ==
 CanYouPasstheTuringTest.com
 Tropes - AI Writing Pattern Directory
+AI detector comparison – Wiki Education Dashboard, December 2026

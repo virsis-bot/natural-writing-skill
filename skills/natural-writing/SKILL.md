@@ -90,13 +90,13 @@ Let sentence length follow the thought: a long sentence where the idea needs qua
 - **Типографика.** «Ёлочки», тире по правилам русской пунктуации (не дефис и не английское тире без пробелов). «Ё» либо везде, либо нигде, но в «всё/все» и подобных — всегда. «Вы» с заглавной только в личном письме.
 
 ## Chat residue in deliverables
-- No assistant talk inside text the user will publish or send: "I hope this helps", "Certainly!", "Here is a…", "Let me know if…", notes to reviewers.
+- No assistant talk inside text the user will publish or send: "I hope this helps", "Certainly!", "Here is a…", "Let me know if…", notes to reviewers, instructions in HTML comments (fact-check this, add a source, replace the placeholder; «добавьте источник»).
 - No unfilled placeholders ([Your Name], 2025-XX-XX, PASTE_URL_HERE).
 - Use the target format's markup (plain text for a form, wikitext for Wikipedia). Straight quotes only where the format needs them (code, wikitext, forms).
 - Customer-service formulas are about *your own* replies ("I have carefully reviewed", "apologies for any inconvenience"). In a customer-facing letter where the company was at fault, a plain "I'm sorry" / «Извините» is required.
 
 ## Citations and edit summaries
-- Only cite sources that exist and that you have seen. Every link must resolve; every claim must be in the cited source.
+- Only cite sources that exist and that you have seen. Every link must resolve and point to the page itself, not the site's home page («ссылка на конкретную страницу, а не на главную»); every claim must be in the cited source.
 - Strip tracking parameters (utm_source=chatgpt.com, utm_source=openai) from URLs.
 - Describe changes concretely ("added 2019 album release"), not boilerplate ("improved clarity and flow"). Don't list what you didn't change.
 
