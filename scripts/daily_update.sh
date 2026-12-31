@@ -29,8 +29,12 @@ if [ "$changed" != "true" ]; then
 fi
 
 rm -f CHANGES.md
-claude -p "$(cat scripts/update_prompt.md)" --model sonnet \
-  --allowedTools "Read,Edit,Write,Glob,Grep" </dev/null >/dev/null
+# Keep the output: on failure (expired key, empty balance) the reason goes to daily.log
+claude_out=$(claude -p "$(cat scripts/update_prompt.md)" --model sonnet \
+  --allowedTools "Read,Edit,Write,Glob,Grep" </dev/null 2>&1) || {
+  echo "claude failed: $(printf '%s' "$claude_out" | tail -c 1000)"
+  false
+}
 
 if ! python3 scripts/validate_skill.py; then
   # Throw away the update and the snapshot so the next run retries it
